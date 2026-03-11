@@ -29,7 +29,7 @@
         "react-dom": "^18.2.0",
         "superjson": "^1.12.4",
         "supertokens-auth-react": "^0.33.1",
-        "supertokens-node": "^14.1.2",
+        "supertokens-node": "^14.1.4",
         "supertokens-web-js": "^0.6.0",
         "swr": "^2.2.0"
     },
